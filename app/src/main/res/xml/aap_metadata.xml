@@ -13,8 +13,8 @@
   </plugin>
   <plugin name="OPNplug-AE" category="Instrument" author="Atsushi Eno"
           developer="Atsushi Eno" unique-id="juceaap:opnplug-ae" library="libOPNplug-AE_Standalone.so"
-          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory"
-          gui:icon="@drawable/ic_opnplug">
+          icon="ic_opnplug.png"
+          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory">
     <extensions bom="0.12.2" />
     <ports>
       <port direction="output" content="audio" name="Left"/>

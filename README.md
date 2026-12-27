@@ -1,7 +1,7 @@
 # aap-juce-adlplug-ae: port of ADLplug-AE to AAP
 
 It is atsushieno/ADLplug-AE, a modernized build of jpcima/ADLplug, ported to
-[AAP (Audio Plugins For Android)](https://github.com/atsushieno/aap-core),
+[AAP (AOSP Audio Plugins)](https://github.com/atsushieno/aap-core),
 using [aap-juce](https://github.com/atsushieno/aap-juce).
 
 A short background on the build changes: it became impossible to maintain
